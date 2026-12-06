@@ -1,0 +1,52 @@
+/* Life-Fi 2.0 — design tokens
+   Source of truth: references/boards/Foundations_board.png
+   ("Promoting positive learning behaviors", INST406 · Group 1).
+   Do not invent new colours. If a screen needs a colour that is not
+   here, use the closest token and note it in the build report. */
+
+:root {
+  /* Brand — kept from the original board, softened for large surfaces */
+  --forest: #233d00;
+  --green: #457a00;
+  --leaf: #6cb33f;
+  --mint: #d9f4cd;
+  --sage: #f3f6ec;
+  --cream: #fffff9;
+
+  /* Topic accents — one colour per science unit */
+  --space: #5b4fd9;
+  --life: #0f9d84;
+  --earth: #c96a2b;
+  --matter: #e0457b;
+  --sun: #ffc93c;
+
+  /* Feedback — amber "try again" instead of red "wrong" */
+  --success: #2e8b1e;
+  --amber-line: #f2c35b;
+  --amber: #9a6412;
+  --danger: #c8353e;
+
+  /* Type */
+  --font-display: "Fredoka", system-ui, sans-serif; /* display & kid moments */
+  --font-body: "Lexend", system-ui, sans-serif; /* everything you read */
+  --text-display: 44px;
+  --text-h1: 32px;
+  --text-h2: 24px;
+  --text-body: 16px; /* 16–18px */
+  --text-small: 13px;
+
+  /* Shape — polish pass: corners ~25% less round than the first pass.
+     Pills and circles stay round. */
+  --radius-card: 16px;
+  --radius-panel: 20px;
+  --radius-pill: 999px;
+
+  /* Motion — see skills/motion.md for the full spec */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-page: 220ms;
+  --dur-micro: 140ms;
+  --dur-bar: 400ms;
+
+  /* Targets — 44px+ everywhere, nothing important on the bottom edge */
+  --target-min: 44px;
+}

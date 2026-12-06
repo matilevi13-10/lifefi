@@ -1,0 +1,6 @@
+# Original upload artifacts (kit/ holds the extracted contents)
+*.zip
+/*.png
+.DS_Store
+node_modules/
+dist/
